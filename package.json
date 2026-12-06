@@ -1,0 +1,21 @@
+{
+  "name": "banking-api-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Safe, reusable Playwright API tests for the demo banking API",
+  "scripts": {
+    "test": "playwright test --project=public",
+    "test:all": "playwright test",
+    "test:authenticated": "playwright test --project=authenticated",
+    "test:admin": "playwright test --project=admin",
+    "test:account": "playwright test --project=account",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
